@@ -94,7 +94,6 @@ public class Matrices {
         System.out.println("pares "+ pares);
         System.out.println("impares "+impares);
     }
-}
 
 //Ejercicios de Matrices para la casa de la Clase 3 de JAVA//
 
@@ -277,5 +276,6 @@ public class Matrices {
             System.out.println("MAYOR COLUMNA 2: " + mayor2);
 
         }
+}
 
 

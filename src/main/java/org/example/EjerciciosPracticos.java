@@ -49,28 +49,31 @@ public class EjerciciosPracticos {
     }
     }
 
-    public void ejerciciosPracticos4(){
+    public void ejerciciosPracticos4() {
         Scanner teclado = new Scanner(System.in);
-        System.out.println("Ingresar primero numero");
+
+        System.out.println("Ingresar primer numero");
         int valor1 = teclado.nextInt();
+
         System.out.println("Ingresar segundo numero");
         int valor2 = teclado.nextInt();
+
         System.out.println("Ingresar tercer numero");
         int valor3 = teclado.nextInt();
 
-        if (valor1>valor2 && valor1>valor3){
+        if (valor1 > valor2 && valor1 > valor3) {
             System.out.println("El numero mayor es: " + valor1);
-        } else if (valor2>valor1 && valor2>valor3);{
-            System.out.println("el numero mayor es: " + valor2);
-        } else if (valor3>valor1 && valor3>valor2){
-            System.out.println("el numero mayor es: " + valor3);
-        } else {
-            System.out.println("error");
 
+        } else if (valor2 > valor1 && valor2 > valor3) {
+            System.out.println("El numero mayor es: " + valor2);
+
+        } else if (valor3 > valor1 && valor3 > valor2) {
+            System.out.println("El numero mayor es: " + valor3);
+
+        } else {
+            System.out.println("Hay numeros iguales.");
         }
     }
-
-
-    }
+}
 
 

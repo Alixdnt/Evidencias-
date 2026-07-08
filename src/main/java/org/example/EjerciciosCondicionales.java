@@ -5,7 +5,6 @@ import java.util.Scanner;
 //Ejercicios Condicionales de la Clase 2 de JAVA//
 
 public class EjerciciosCondicionales {
-    public static class Variable{
         public void ejerciciocondicionales1(){
             Scanner teclado = new Scanner(System.in);
             System.out.println("ingresar un numero");
@@ -66,101 +65,7 @@ public class EjerciciosCondicionales {
                 System.out.println("error");
             }
         }
-    }
-
 }
-
-//Ejercicios Condicional Adicionales de la Clase 2 de JAVA//
-
-public void ejerciciocondicionales5(){
-
-    Scanner teclado = new Scanner(System.in);
-
-    System.out.println("Ingrese la edad:");
-    int edad = teclado.nextInt();
-
-    if(edad >= 18){
-
-        System.out.println("Es mayor de edad");
-
-    }else{
-
-        System.out.println("Es menor de edad");
-
-    }
-
-}
-
-public void ejerciciocondicionales6(){
-
-    Scanner teclado = new Scanner(System.in);
-
-    System.out.println("Ingrese un numero:");
-    int numero = teclado.nextInt();
-
-    if(numero > 0){
-
-        System.out.println("El doble es: " + (numero * 2));
-
-    }else if(numero < 0){
-
-        System.out.println("El triple es: " + (numero * 3));
-
-    }else{
-
-        System.out.println("Resultado: 0");
-
-    }
-
-}
-
-public void ejerciciocondicionales7(){
-
-    Scanner teclado = new Scanner(System.in);
-
-    System.out.println("Ingrese el primer numero:");
-    int a = teclado.nextInt();
-
-    System.out.println("Ingrese el segundo numero:");
-    int b = teclado.nextInt();
-
-    System.out.println("Ingrese el tercer numero:");
-    int c = teclado.nextInt();
-
-    if(a >= b && b >= c){
-
-        System.out.println("Ascendente: " + c + " " + b + " " + a);
-        System.out.println("Descendente: " + a + " " + b + " " + c);
-
-    }else if(a >= c && c >= b){
-
-        System.out.println("Ascendente: " + b + " " + c + " " + a);
-        System.out.println("Descendente: " + a + " " + c + " " + b);
-
-    }else if(b >= a && a >= c){
-
-        System.out.println("Ascendente: " + c + " " + a + " " + b);
-        System.out.println("Descendente: " + b + " " + a + " " + c);
-
-    }else if(b >= c && c >= a){
-
-        System.out.println("Ascendente: " + a + " " + c + " " + b);
-        System.out.println("Descendente: " + b + " " + c + " " + a);
-
-    }else if(c >= a && a >= b){
-
-        System.out.println("Ascendente: " + b + " " + a + " " + c);
-        System.out.println("Descendente: " + c + " " + a + " " + b);
-
-    }else{
-
-        System.out.println("Ascendente: " + a + " " + b + " " + c);
-        System.out.println("Descendente: " + c + " " + b + " " + a);
-
-    }
-
-}
-
 
 
 

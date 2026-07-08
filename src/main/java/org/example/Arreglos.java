@@ -2,7 +2,7 @@ package org.example;
 
 import java.util.Scanner;
 
-//Ejercicios de Arreglos de la Clase 3 de JAVA//
+//Ejercicios de Arreglos de la Clase 3 de JAVA--GIT //
 public class Arreglos {
         public void ejercicioOne(){
             int suma =0;
@@ -121,7 +121,6 @@ public class Arreglos {
             System.out.println("RESPUESTA "+ result);
             System.out.println("POSICCION "+ proces);
         }
-    }
 //Ejercicios de Arreglos para la casa de la Clase 3 de JAVA//
 
         public void ejercicioFive(){
@@ -236,5 +235,5 @@ public class Arreglos {
             }
 
             System.out.println("Cantidad de multiplos: " + cantidad);
-
         }
+}

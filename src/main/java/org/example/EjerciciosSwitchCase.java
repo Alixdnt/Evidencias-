@@ -5,79 +5,80 @@ import java.util.Scanner;
 //Ejercicios con Switch Case de la Clase 2 de JAVA//
 
 public class EjerciciosSwitchCase {
-    public void ejercicioSwitchCase1(){
+    public void ejercicioSwitchCase1() {
         Scanner teclado = new Scanner(System.in);
         System.out.println("ingresar el numero del mes");
 
         int valor1 = teclado.nextInt();
-        String mes ="";
-        switch (valor1){
+        String mes = "";
+        switch (valor1) {
             case 1:
-                mes ="enero";
+                mes = "enero";
                 break;
             case 2:
-                mes ="febrero";
+                mes = "febrero";
                 break;
             case 3:
-                mes ="marzo";
+                mes = "marzo";
                 break;
             case 4:
-                mes ="abril";
+                mes = "abril";
                 break;
             case 5:
-                mes ="mayo";
+                mes = "mayo";
                 break;
             case 6:
-                mes ="junio";
+                mes = "junio";
                 break;
             case 7:
-                mes ="julio";
+                mes = "julio";
                 break;
             case 8:
-                mes ="agosto";
+                mes = "agosto";
                 break;
             case 9:
-                mes ="septiembre";
+                mes = "septiembre";
                 break;
             case 10:
-                mes ="octubre";
+                mes = "octubre";
                 break;
             case 11:
-                mes ="noviembre";
+                mes = "noviembre";
                 break;
             case 12:
-                mes ="diciembre";
+                mes = "diciembre";
                 break;
         }
-        if (valor1>12){
+        if (valor1 > 12) {
             System.out.println("error");
-        }else {
+        } else {
             System.out.println("mes del año es: " + mes);
         }
     }
-    public void ejercicio2SwitchCase(){
+
+    public void ejercicio2SwitchCase() {
         Scanner teclado = new Scanner(System.in);
         System.out.println("ingresar el numero del mes");
 
         int valor1 = teclado.nextInt();
         System.out.println("ingresar el numero del dia");
         int valor2 = teclado.nextInt();
-        String mes ="";
+        String mes = "";
 
-        switch (valor1){
+        switch (valor1) {
             case 1:
             case 2:
             case 3:
-                mes ="VERANO";
-                if (valor1 ==3 && valor2>20) {
+                mes = "VERANO";
+                if (valor1 == 3 && valor2 > 20) {
                     mes = "OTOÑO";
                 }
                 break;
             case 4:
             case 5:
             case 6:
-                mes ="OTOÑO";
-                if (valor1==6 && valor2>21){
+                mes = "OTOÑO";
+                if (valor1 == 6 && valor2 > 21) {
                     mes = "INVIERNO";
                 }
                 break;
@@ -85,7 +86,7 @@ public class EjerciciosSwitchCase {
             case 8:
             case 9:
                 mes = "INVIERNO";
-                if (valor1==9 && valor2>22){
+                if (valor1 == 9 && valor2 > 22) {
                     mes = "PRIMAVERA";
                 }
                 break;
@@ -93,18 +94,17 @@ public class EjerciciosSwitchCase {
             case 11:
             case 12:
                 mes = "PRIMAVERA";
-                if (valor1==12 && valor2>20){
-                    mes= "VERANO";
+                if (valor1 == 12 && valor2 > 20) {
+                    mes = "VERANO";
                 }
                 break;
         }
-        System.out.println("ESTACION " +mes);
+        System.out.println("ESTACION " + mes);
     }
-}
 
 //Ejercicios con Switch Case Adicional de la Clase 2 de JAVA//
 
-    public void ejercicio3SwitchCase(){
+    public void ejercicio3SwitchCase() {
 
         Scanner teclado = new Scanner(System.in);
 
@@ -119,7 +119,7 @@ public class EjerciciosSwitchCase {
         int decena = (numero % 100) / 10;
         int unidad = numero % 10;
 
-        switch (millar){
+        switch (millar) {
 
             case 1:
                 romano = romano + "M";
@@ -135,7 +135,7 @@ public class EjerciciosSwitchCase {
 
         }
 
-        switch (centena){
+        switch (centena) {
 
             case 1:
                 romano = romano + "C";
@@ -167,7 +167,7 @@ public class EjerciciosSwitchCase {
 
         }
 
-        switch (decena){
+        switch (decena) {
 
             case 1:
                 romano = romano + "X";
@@ -199,7 +199,7 @@ public class EjerciciosSwitchCase {
 
         }
 
-        switch (unidad){
+        switch (unidad) {
 
             case 1:
                 romano = romano + "I";
@@ -231,11 +231,11 @@ public class EjerciciosSwitchCase {
 
         }
 
-        if(numero > 0 && numero < 4000){
+        if (numero > 0 && numero < 4000) {
 
             System.out.println("Numero Romano: " + romano);
 
-        }else{
+        } else {
 
             System.out.println("Numero fuera de rango");
 
@@ -243,51 +243,52 @@ public class EjerciciosSwitchCase {
 
     }
 
-public void ejercicio4SwitchCase(){
+    public void ejercicio4SwitchCase() {
 
-    Scanner teclado = new Scanner(System.in);
+        Scanner teclado = new Scanner(System.in);
 
-    System.out.println("Ingrese la cantidad de kilos:");
-    double kilos = teclado.nextDouble();
+        System.out.println("Ingrese la cantidad de kilos:");
+        double kilos = teclado.nextDouble();
 
-    System.out.println("Ingrese el precio por kilo:");
-    double precio = teclado.nextDouble();
+        System.out.println("Ingrese el precio por kilo:");
+        double precio = teclado.nextDouble();
 
-    double total = kilos * precio;
-    double descuento = 0;
-    int opcion = 0;
+        double total = kilos * precio;
+        double descuento = 0;
+        int opcion = 0;
 
-    if(kilos >= 0 && kilos <= 2){
-        opcion = 1;
-    }else if(kilos > 2 && kilos <= 5){
-        opcion = 2;
-    }else if(kilos > 5 && kilos <= 10){
-        opcion = 3;
-    }else if(kilos > 10){
-        opcion = 4;
+        if (kilos >= 0 && kilos <= 2) {
+            opcion = 1;
+        } else if (kilos > 2 && kilos <= 5) {
+            opcion = 2;
+        } else if (kilos > 5 && kilos <= 10) {
+            opcion = 3;
+        } else if (kilos > 10) {
+            opcion = 4;
+        }
+
+        switch (opcion) {
+
+            case 1:
+                descuento = total * 0;
+                break;
+
+            case 2:
+                descuento = total * 0.10;
+                break;
+
+            case 3:
+                descuento = total * 0.20;
+                break;
+
+            case 4:
+                descuento = total * 0.30;
+                break;
+        }
+
+        System.out.println("Total de compra: " + total);
+        System.out.println("Descuento: " + descuento);
+        System.out.println("Total a pagar: " + (total - descuento));
+
     }
-
-    switch(opcion){
-
-        case 1:
-            descuento = total * 0;
-            break;
-
-        case 2:
-            descuento = total * 0.10;
-            break;
-
-        case 3:
-            descuento = total * 0.20;
-            break;
-
-        case 4:
-            descuento = total * 0.30;
-            break;
-    }
-
-    System.out.println("Total de compra: " + total);
-    System.out.println("Descuento: " + descuento);
-    System.out.println("Total a pagar: " + (total - descuento));
-
 }
